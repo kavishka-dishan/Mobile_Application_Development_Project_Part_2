@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951725380735",
+    "project_id": "vestra-store",
+    "storage_bucket": "vestra-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951725380735:android:3ff7d9fd0e025dcabc9b4a",
+        "android_client_info": {
+          "package_name": "com.example.vestra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxTzX4uBYdsdW47KozhrpeGhBvz4YsQBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
